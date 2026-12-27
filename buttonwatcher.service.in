@@ -1,0 +1,12 @@
+[Unit]
+Description=AsteroidOS lower button watcher service
+After=dbus.service
+
+[Service]
+Type=simple
+ExecStart=@CMAKE_INSTALL_FULL_SBINDIR@/buttonwatcher
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target
